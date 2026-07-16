@@ -1,0 +1,220 @@
+{
+  "textures": {
+    "survivor-knife-idle": {
+      "file": "sprites/gen/survivor-knife-idle.png",
+      "frameWidth": 289,
+      "frameHeight": 224,
+      "frames": 20
+    },
+    "survivor-knife-move": {
+      "file": "sprites/gen/survivor-knife-move.png",
+      "frameWidth": 279,
+      "frameHeight": 219,
+      "frames": 20
+    },
+    "survivor-knife-melee": {
+      "file": "sprites/gen/survivor-knife-melee.png",
+      "frameWidth": 329,
+      "frameHeight": 300,
+      "frames": 15
+    },
+    "survivor-handgun-idle": {
+      "file": "sprites/gen/survivor-handgun-idle.png",
+      "frameWidth": 253,
+      "frameHeight": 216,
+      "frames": 20
+    },
+    "survivor-handgun-move": {
+      "file": "sprites/gen/survivor-handgun-move.png",
+      "frameWidth": 258,
+      "frameHeight": 220,
+      "frames": 20
+    },
+    "survivor-handgun-shoot": {
+      "file": "sprites/gen/survivor-handgun-shoot.png",
+      "frameWidth": 255,
+      "frameHeight": 215,
+      "frames": 3
+    },
+    "survivor-handgun-reload": {
+      "file": "sprites/gen/survivor-handgun-reload.png",
+      "frameWidth": 260,
+      "frameHeight": 230,
+      "frames": 15
+    },
+    "survivor-rifle-idle": {
+      "file": "sprites/gen/survivor-rifle-idle.png",
+      "frameWidth": 313,
+      "frameHeight": 207,
+      "frames": 20
+    },
+    "survivor-rifle-move": {
+      "file": "sprites/gen/survivor-rifle-move.png",
+      "frameWidth": 313,
+      "frameHeight": 206,
+      "frames": 20
+    },
+    "survivor-rifle-shoot": {
+      "file": "sprites/gen/survivor-rifle-shoot.png",
+      "frameWidth": 312,
+      "frameHeight": 206,
+      "frames": 3
+    },
+    "survivor-rifle-reload": {
+      "file": "sprites/gen/survivor-rifle-reload.png",
+      "frameWidth": 322,
+      "frameHeight": 217,
+      "frames": 20
+    },
+    "survivor-shotgun-idle": {
+      "file": "sprites/gen/survivor-shotgun-idle.png",
+      "frameWidth": 313,
+      "frameHeight": 207,
+      "frames": 20
+    },
+    "survivor-shotgun-move": {
+      "file": "sprites/gen/survivor-shotgun-move.png",
+      "frameWidth": 313,
+      "frameHeight": 206,
+      "frames": 20
+    },
+    "survivor-shotgun-shoot": {
+      "file": "sprites/gen/survivor-shotgun-shoot.png",
+      "frameWidth": 312,
+      "frameHeight": 206,
+      "frames": 3
+    },
+    "survivor-shotgun-reload": {
+      "file": "sprites/gen/survivor-shotgun-reload.png",
+      "frameWidth": 322,
+      "frameHeight": 217,
+      "frames": 20
+    },
+    "feet-walk": {
+      "file": "sprites/gen/feet-walk.png",
+      "frameWidth": 172,
+      "frameHeight": 124,
+      "frames": 20
+    },
+    "feet-idle": {
+      "file": "sprites/gen/feet-idle.png",
+      "frameWidth": 132,
+      "frameHeight": 155,
+      "frames": 1
+    },
+    "monster1-idle": {
+      "file": "sprites/gen/monster1-idle.png",
+      "frameWidth": 241,
+      "frameHeight": 222,
+      "frames": 17
+    },
+    "monster1-move": {
+      "file": "sprites/gen/monster1-move.png",
+      "frameWidth": 288,
+      "frameHeight": 311,
+      "frames": 17
+    },
+    "monster1-attack": {
+      "file": "sprites/gen/monster1-attack.png",
+      "frameWidth": 318,
+      "frameHeight": 294,
+      "frames": 9
+    },
+    "monster2": {
+      "file": "sprites/gen/monster2.png",
+      "frameWidth": 168,
+      "frameHeight": 168,
+      "frames": 18
+    },
+    "monster3": {
+      "file": "sprites/gen/monster3.png",
+      "frameWidth": 240,
+      "frameHeight": 240,
+      "frames": 18
+    },
+    "monster4": {
+      "file": "sprites/gen/monster4.png",
+      "frameWidth": 200,
+      "frameHeight": 200,
+      "frames": 18
+    },
+    "monster5": {
+      "file": "sprites/gen/monster5.png",
+      "frameWidth": 220,
+      "frameHeight": 220,
+      "frames": 18
+    },
+    "boss1": {
+      "file": "sprites/gen/boss1.png",
+      "frameWidth": 160,
+      "frameHeight": 160,
+      "frames": 18
+    },
+    "boss2": {
+      "file": "sprites/gen/boss2.png",
+      "frameWidth": 230,
+      "frameHeight": 230,
+      "frames": 18
+    },
+    "monster6-idle": {
+      "file": "sprites/gen/monster6-idle.png",
+      "frameWidth": 112,
+      "frameHeight": 135,
+      "frames": 8
+    },
+    "monster6-move": {
+      "file": "sprites/gen/monster6-move.png",
+      "frameWidth": 112,
+      "frameHeight": 135,
+      "frames": 8
+    },
+    "monster6-attack": {
+      "file": "sprites/gen/monster6-attack.png",
+      "frameWidth": 112,
+      "frameHeight": 135,
+      "frames": 8
+    },
+    "monster6-death": {
+      "file": "sprites/gen/monster6-death.png",
+      "frameWidth": 112,
+      "frameHeight": 135,
+      "frames": 8
+    },
+    "boss3-idle": {
+      "file": "sprites/gen/boss3-idle.png",
+      "frameWidth": 195,
+      "frameHeight": 175,
+      "frames": 8
+    },
+    "boss3-move": {
+      "file": "sprites/gen/boss3-move.png",
+      "frameWidth": 195,
+      "frameHeight": 175,
+      "frames": 8
+    },
+    "boss3-attack": {
+      "file": "sprites/gen/boss3-attack.png",
+      "frameWidth": 195,
+      "frameHeight": 175,
+      "frames": 8
+    },
+    "boss3-attack2": {
+      "file": "sprites/gen/boss3-attack2.png",
+      "frameWidth": 195,
+      "frameHeight": 175,
+      "frames": 8
+    },
+    "boss3-hurt": {
+      "file": "sprites/gen/boss3-hurt.png",
+      "frameWidth": 195,
+      "frameHeight": 175,
+      "frames": 8
+    },
+    "boss3-death": {
+      "file": "sprites/gen/boss3-death.png",
+      "frameWidth": 195,
+      "frameHeight": 175,
+      "frames": 8
+    }
+  }
+}
